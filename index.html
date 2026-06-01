@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WANG HEDI - 官方粉丝应援站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(140deg,#0c0914,#1c1033,#0b0b0c);
+            color: #ffffff;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .blur-bg {
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(138, 43, 226, 0.2) 0%, rgba(0,0,0,0) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-top: 40px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+        }
+
+        .purple-text {
+            background: linear-gradient(135deg, #b066ff 0%, #7a22ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: #a292c5;
+            font-size: 1.2rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(125, 75, 210, 0.05);
+            border: 1px solid rgba(145, 95, 235, 0.12);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(138, 43, 226, 0.4); 
+        }
+
+        .card-full { grid-column: span 12; }
+
+        @media (max-width: 768px) {
+            .card-full { grid-column: span 12; }
+            header h1{font-size:2.5rem;}
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color:#c4a4ff;
+        }
+
+        .intro-p {
+            color: #ceced2;
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+        }
+
+        .apple-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #8a2bfe 0%, #6200ea 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(138, 43, 226, 0.3);
+            border:none;
+            cursor: pointer;
+        }
+
+        .apple-btn:hover {
+            opacity: 0.9;
+        }
+
+        .work-tag {
+            display: inline-block;
+            background: rgba(138, 43, 226, 0.15);
+            color: #bf80ff;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        /*留言板样式*/
+        .comment-section{
+            margin-top:50px;
+            border-top: 1px solid rgba(142, 92, 228, 0.18);
+            padding-top:40px;
+        }
+        .comment-box{
+            background:rgba(125, 75, 210, 0.05);
+            border-radius:18px;
+            padding:25px;
+            border:1px solid rgba(145, 95, 235, 0.15);
+        }
+        input,textarea{
+            width:100%;
+            background:rgba(255,255,255,0.06);
+            border:1px solid rgba(150,100,240,0.2);
+            border-radius:12px;
+            padding:12px;
+            margin:8px 0;
+            color:#fff;
+            outline:none;
+        }
+        .item{
+            background:rgba(138,43,226,0.08);
+            padding:15px;
+            border-radius:12px;
+            margin:12px 0;
+        }
+        .name{
+            color:#b066ff;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blur-bg"></div>
+
+    <div class="container">
+        <header>
+            <h1>王鹤棣 <span class="purple-text">WANG HEDI</span></h1>
+            <p>演员 · 模特 · 潮流引领者</p >
+        </header>
+
+        <div class="grid-layout">
+            
+            <div class="card card-full">
+                <h2>🔮 个人简介</h2>
+                <p class="intro-p">王鹤棣，青年演员、歌手、潮牌创立者。以独特的气质与极具张力的演技备受瞩目。代表作《苍兰诀》、《理智派生活》等。</p >
+                <p class="intro-p">不定义自我，打破常规，在光影之间探索无限可能。</p >
+                <button class="apple-btn">探索更多作品</button>
+            </div>
+
+            <div class="card card-full">
+                <h2>🎬 影视里程碑</h2>
+                <div>
+                    <span class="work-tag">2022 《苍兰诀》- 东方青苍</span>
+                    <span class="work-tag">2023 《以爱为营》- 时宴</span>
+                    <span class="work-tag">2024 《大奉打更人》- 许七安</span>
+                    <span class="work-tag">潮流主理人 D.DESIRE</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!--真正可以永久保存的留言区-->
+        <div class="comment-section">
+            <h3 style="text-align:center;font-size:22px;color:#c9b2f5;margin-bottom:25px;">💬 粉丝留言互动区</h3>
+            <div class="comment-box">
+                <input type="text" id="username" placeholder="请输入你的昵称">
+                <textarea id="msg" rows="4" placeholder="写下你对王鹤棣的留言祝福......"></textarea>
+                <button onclick="addComment()" class="apple-btn">发布留言</button>
+
+                <div id="list"></div>
+            </div>
+        </div>
+    </div>
+
+<script>
+//本地储存 刷新永久不消失
+function getList(){
+    let data = localStorage.getItem("liuyan")
+    return data ? JSON.parse(data) : []
+}
+function show(){
+    let arr = getList()
+    let html=""
+    arr.forEach(item=>{
+        html +=`
+        <div class="item">
+            <span class="name">${item.nick}</span>
+            <p style="margin-top:8px;color:#ddd">${item.text}</p >
+        </div>
+        `
+    })
+    document.getElementById("list").innerHTML=html
+}
+function addComment(){
+    let nick = document.getElementById("username").value
+    let text = document.getElementById("msg").value
+    if(!nick||!text){
+        alert("昵称和留言不可以为空")
+        return
+    }
+    let arr = getList()
+    arr.push({nick,text})
+    localStorage.setItem("liuyan",JSON.stringify(arr))
+    show()
+    document.getElementById("username").value=""
+    document.getElementById("msg").value=""
+}
+show()
+</script>
+
+</body>
+</html>
